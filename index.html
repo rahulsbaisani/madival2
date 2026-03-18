@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Madival Edits — Details</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Syne:wght@700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ░░ NOISE GRAIN OVERLAY ░░ -->
+  <canvas id="grainCanvas" aria-hidden="true"></canvas>
+
+  <!-- ░░ FLOATING ORBS ░░ -->
+  <div class="orb orb-a" aria-hidden="true"></div>
+  <div class="orb orb-b" aria-hidden="true"></div>
+  <div class="orb orb-c" aria-hidden="true"></div>
+  <div class="orb orb-d" aria-hidden="true"></div>
+
+  <!-- ════════════════════════════
+       NAVBAR
+  ════════════════════════════ -->
+  <header class="header" id="header">
+    <nav class="nav">
+      <a href="#home" class="nav-brand">
+        <span class="brand-bracket">[</span>
+        ME
+        <span class="brand-bracket">]</span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home"     class="nav-a" data-text="Home">Home</a></li>
+        <li><a href="#about"    class="nav-a" data-text="About">About</a></li>
+        <li><a href="#services" class="nav-a" data-text="Services">Services</a></li>
+        <li><a href="#process"  class="nav-a" data-text="Process">Process</a></li>
+        <li><a href="#pricing"  class="nav-a" data-text="Pricing">Pricing</a></li>
+        <li><a href="#contact"  class="nav-a" data-text="Contact">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="nav-cta">Hire Me</a>
+
+      <button class="burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ════════════════════════════
+       HERO
+  ════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-grid">
+
+      <!-- Left column: text -->
+      <div class="hero-left">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for projects · 2026
+        </div>
+
+        <h1 class="hero-h1">
+          <span class="h1-row">
+            <span class="h1-word fade-up" style="--d:0.1s">Crafting</span>
+          </span>
+          <span class="h1-row h1-gradient">
+            <span class="h1-word fade-up" style="--d:0.25s">Cinematic</span>
+          </span>
+          <span class="h1-row">
+            <span class="h1-word fade-up" style="--d:0.4s">Stories</span>
+            <span class="h1-outline fade-up" style="--d:0.5s">Frame</span>
+          </span>
+          <span class="h1-row">
+            <span class="h1-outline fade-up" style="--d:0.6s">by</span>
+            <span class="h1-word fade-up" style="--d:0.7s">Frame.</span>
+          </span>
+        </h1>
+
+        <p class="hero-desc fade-up" style="--d:0.85s">
+          Professional video &amp; photo editing for creators, influencers, and businesses — delivering content that stops the scroll and starts the conversation.
+        </p>
+
+        <div class="hero-btns fade-up" style="--d:1s">
+          <a href="#services" class="btn-glow">Explore Services</a>
+          <a href="#contact"  class="btn-line">
+            Let's Talk
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h12M10 4l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right column: info cards -->
+      <div class="hero-right fade-up" style="--d:0.6s">
+
+        <div class="info-card glass">
+          <p class="ic-label">Studio</p>
+          <p class="ic-value">Madival Edits</p>
+          <p class="ic-sub">by Chethan A R</p>
+        </div>
+
+        <div class="info-card glass ic-accent">
+          <p class="ic-label">Based in</p>
+          <p class="ic-value">India 🇮🇳</p>
+          <p class="ic-sub">Working globally · Remote</p>
+        </div>
+
+        <div class="info-card glass">
+          <p class="ic-label">Speciality</p>
+          <p class="ic-value">Video · Photo</p>
+          <p class="ic-sub">Reels · YT · Shorts · Cinematic</p>
+        </div>
+
+        <div class="hero-stats-row">
+          <div class="hs">
+            <span class="hs-n counter" data-target="100">0</span><span class="hs-n">+</span>
+            <span class="hs-l">Projects</span>
+          </div>
+          <div class="hs-sep"></div>
+          <div class="hs">
+            <span class="hs-n counter" data-target="50">0</span><span class="hs-n">+</span>
+            <span class="hs-l">Clients</span>
+          </div>
+          <div class="hs-sep"></div>
+          <div class="hs">
+            <span class="hs-n">24</span><span class="hs-n">h</span>
+            <span class="hs-l">Turnaround</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scrolling ticker -->
+    <div class="ticker-wrap" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Video Editing</span><span class="ticker-dot">◆</span>
+        <span>Photo Editing</span><span class="ticker-dot">◆</span>
+        <span>Instagram Reels</span><span class="ticker-dot">◆</span>
+        <span>YT Shorts</span><span class="ticker-dot">◆</span>
+        <span>Cinematic Edits</span><span class="ticker-dot">◆</span>
+        <span>Color Grading</span><span class="ticker-dot">◆</span>
+        <span>Motion Graphics</span><span class="ticker-dot">◆</span>
+        <span>Sound Design</span><span class="ticker-dot">◆</span>
+        <!-- Duplicate for seamless loop -->
+        <span>Video Editing</span><span class="ticker-dot">◆</span>
+        <span>Photo Editing</span><span class="ticker-dot">◆</span>
+        <span>Instagram Reels</span><span class="ticker-dot">◆</span>
+        <span>YT Shorts</span><span class="ticker-dot">◆</span>
+        <span>Cinematic Edits</span><span class="ticker-dot">◆</span>
+        <span>Color Grading</span><span class="ticker-dot">◆</span>
+        <span>Motion Graphics</span><span class="ticker-dot">◆</span>
+        <span>Sound Design</span><span class="ticker-dot">◆</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════
+       ABOUT
+  ════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="about-inner container">
+
+      <div class="about-left reveal">
+        <p class="section-eyebrow">Who We Are</p>
+        <h2 class="section-h2">
+          Creative editing,<br/>
+          <em>without compromise.</em>
+        </h2>
+        <p class="about-body">
+          Madival Edits is a boutique creative editing studio founded by <strong>Chethan A R</strong>. We exist to bridge the gap between raw footage and cinematic expression — turning everyday clips into content that demands attention.
+        </p>
+        <p class="about-body">
+          We work with YouTube creators, Instagram influencers, personal brands, and small businesses across India and globally. Every edit is treated as a unique creative challenge, not a template.
+        </p>
+
+        <div class="about-pills">
+          <span class="pill">Fast Delivery</span>
+          <span class="pill">Affordable</span>
+          <span class="pill">Revision-Friendly</span>
+          <span class="pill">4K Ready</span>
+          <span class="pill">Custom Style</span>
+        </div>
+      </div>
+
+      <div class="about-right reveal" style="--rd:0.2s">
+        <div class="about-card glass-deep">
+          <span class="ac-icon">🎬</span>
+          <h3>Our Mission</h3>
+          <p>To make premium video and photo editing accessible to every creator — regardless of budget or scale.</p>
+        </div>
+        <div class="about-card glass-deep" style="margin-top: 20px;">
+          <span class="ac-icon">✨</span>
+          <h3>Our Vision</h3>
+          <p>To be the go-to creative partner for the next generation of digital storytellers across India and beyond.</p>
+        </div>
+        <div class="about-quote reveal" style="--rd:0.35s">
+          <blockquote>
+            "Every frame is a decision. We make every decision count."
+          </blockquote>
+          <cite>— Chethan A R, Founder</cite>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════
+       SERVICES
+  ════════════════════════════ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">What We Offer</p>
+        <h2 class="section-h2">Services built for <br/><span class="gradient-text">modern creators.</span></h2>
+      </div>
+
+      <div class="services-bento">
+
+        <!-- Card 1 — large -->
+        <div class="bento-card bc-large glass-card reveal">
+          <div class="bc-number">01</div>
+          <div class="bc-icon-wrap">
+            <div class="bc-icon">▶</div>
+          </div>
+          <h3 class="bc-title">Video Editing</h3>
+          <p class="bc-desc">End-to-end editing for YouTube videos, Reels, Shorts and long-form content. Fast cuts, pacing, color grade and export-ready files.</p>
+          <ul class="bc-tags">
+            <li>Instagram Reels</li>
+            <li>YouTube Shorts</li>
+            <li>Long-form YouTube</li>
+            <li>Podcast clips</li>
+          </ul>
+          <div class="bc-arrow">↗</div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bento-card glass-card reveal" style="--rd:0.1s">
+          <div class="bc-number">02</div>
+          <div class="bc-icon-wrap"><div class="bc-icon">◈</div></div>
+          <h3 class="bc-title">Photo Editing</h3>
+          <p class="bc-desc">Cinematic LUTs, skin retouching, background cleanup, and visual brand consistency across your entire feed.</p>
+          <ul class="bc-tags">
+            <li>Color Grading</li>
+            <li>Skin Retouching</li>
+            <li>Background Removal</li>
+          </ul>
+          <div class="bc-arrow">↗</div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bento-card glass-card reveal" style="--rd:0.2s">
+          <div class="bc-number">03</div>
+          <div class="bc-icon-wrap"><div class="bc-icon">✦</div></div>
+          <h3 class="bc-title">Cinematic Edits</h3>
+          <p class="bc-desc">Hollywood-grade transitions, motion graphics, sound design, VFX overlays — for content that transcends social media.</p>
+          <ul class="bc-tags">
+            <li>Custom Transitions</li>
+            <li>Motion Graphics</li>
+            <li>Sound Design</li>
+          </ul>
+          <div class="bc-arrow">↗</div>
+        </div>
+
+        <!-- Card 4 — wide -->
+        <div class="bento-card bc-wide glass-card reveal" style="--rd:0.3s">
+          <div class="bc-number">04</div>
+          <div class="bc-icon-wrap"><div class="bc-icon">⚡</div></div>
+          <h3 class="bc-title">Rush Delivery</h3>
+          <p class="bc-desc">Deadline tomorrow? We offer same-day and 24-hour turnaround on selected services. Quality never suffers — speed is just part of our process.</p>
+          <ul class="bc-tags">
+            <li>Same Day</li>
+            <li>24h Turnaround</li>
+            <li>Priority Queue</li>
+            <li>Revisions Included</li>
+          </ul>
+          <div class="bc-arrow">↗</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════
+       PROCESS
+  ════════════════════════════ -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">How It Works</p>
+        <h2 class="section-h2">Simple. Fast. <span class="gradient-text">Flawless.</span></h2>
+      </div>
+
+      <div class="process-track">
+
+        <div class="process-step reveal">
+          <div class="ps-line" aria-hidden="true"></div>
+          <div class="ps-node">
+            <span class="ps-num">01</span>
+          </div>
+          <div class="ps-body">
+            <h3>Share Your Footage</h3>
+            <p>Send us your raw clips, photos, or files via Google Drive, WeTransfer, or any cloud link. Tell us your vision, platform, and deadline.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal" style="--rd:0.1s">
+          <div class="ps-line" aria-hidden="true"></div>
+          <div class="ps-node">
+            <span class="ps-num">02</span>
+          </div>
+          <div class="ps-body">
+            <h3>We Discuss &amp; Plan</h3>
+            <p>We review your material, discuss your style preferences, reference edits you love, and lock in the creative direction before we begin.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal" style="--rd:0.2s">
+          <div class="ps-line" aria-hidden="true"></div>
+          <div class="ps-node">
+            <span class="ps-num">03</span>
+          </div>
+          <div class="ps-body">
+            <h3>Edit &amp; Refine</h3>
+            <p>We craft the edit with precision — cutting, grading, adding music, graphics, and effects. First draft delivered within the agreed timeline.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal" style="--rd:0.3s">
+          <div class="ps-line last" aria-hidden="true"></div>
+          <div class="ps-node">
+            <span class="ps-num">04</span>
+          </div>
+          <div class="ps-body">
+            <h3>Deliver &amp; Revise</h3>
+            <p>You review the output. We offer revision rounds until you're 100% satisfied. Final export in your preferred resolution and format — ready to post.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════
+       PRICING
+  ════════════════════════════ -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">Transparent Pricing</p>
+        <h2 class="section-h2">No hidden charges.<br/><span class="gradient-text">Just great work.</span></h2>
+        <p class="section-sub">All plans include revisions. Contact us for custom packages.</p>
+      </div>
+
+      <div class="pricing-grid">
+
+        <div class="price-card glass-card reveal">
+          <div class="pc-tier">Starter</div>
+          <div class="pc-price">
+            <span class="pc-currency">₹</span>
+            <span class="pc-amount">499</span>
+            <span class="pc-unit">/ edit</span>
+          </div>
+          <p class="pc-desc">Perfect for quick Reels, Shorts, or single photo edits.</p>
+          <ul class="pc-list">
+            <li>✦ Up to 60 sec video</li>
+            <li>✦ 1 revision round</li>
+            <li>✦ Color grading</li>
+            <li>✦ Music sync</li>
+            <li>✦ 48h delivery</li>
+          </ul>
+          <a href="#contact" class="btn-plan">Get Started</a>
+        </div>
+
+        <div class="price-card glass-card pc-featured reveal" style="--rd:0.1s">
+          <div class="pc-badge">Most Popular</div>
+          <div class="pc-tier">Creator</div>
+          <div class="pc-price">
+            <span class="pc-currency">₹</span>
+            <span class="pc-amount">1,299</span>
+            <span class="pc-unit">/ edit</span>
+          </div>
+          <p class="pc-desc">For serious creators who need cinematic-quality content consistently.</p>
+          <ul class="pc-list">
+            <li>✦ Up to 10 min video</li>
+            <li>✦ 3 revision rounds</li>
+            <li>✦ Advanced color grade</li>
+            <li>✦ Custom transitions</li>
+            <li>✦ Subtitles/captions</li>
+            <li>✦ 24h delivery</li>
+          </ul>
+          <a href="#contact" class="btn-plan btn-plan-accent">Get Started</a>
+        </div>
+
+        <div class="price-card glass-card reveal" style="--rd:0.2s">
+          <div class="pc-tier">Pro</div>
+          <div class="pc-price">
+            <span class="pc-currency">₹</span>
+            <span class="pc-amount">2,999</span>
+            <span class="pc-unit">/ edit</span>
+          </div>
+          <p class="pc-desc">Full-scale cinematic production for brands and professional creators.</p>
+          <ul class="pc-list">
+            <li>✦ Unlimited length</li>
+            <li>✦ Unlimited revisions</li>
+            <li>✦ VFX &amp; motion graphics</li>
+            <li>✦ Sound design</li>
+            <li>✦ Thumbnail design</li>
+            <li>✦ Priority support</li>
+          </ul>
+          <a href="#contact" class="btn-plan">Get Started</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════
+       WHY US
+  ════════════════════════════ -->
+  <section class="why" id="why">
+    <div class="container">
+      <div class="why-inner">
+        <div class="why-left reveal">
+          <p class="section-eyebrow">Why Madival Edits</p>
+          <h2 class="section-h2">The difference<br/>is in the <span class="gradient-text">details.</span></h2>
+        </div>
+        <div class="why-right">
+          <div class="why-item reveal">
+            <div class="wi-icon">◈</div>
+            <div class="wi-text">
+              <h4>Human, not template</h4>
+              <p>Every project is edited by hand. No AI auto-edit tools, no cookie-cutter templates — just genuine creative craft tailored to your style.</p>
+            </div>
+          </div>
+          <div class="why-item reveal" style="--rd:0.1s">
+            <div class="wi-icon">◈</div>
+            <div class="wi-text">
+              <h4>Affordable without compromise</h4>
+              <p>We believe high-quality editing should not require a Hollywood budget. Premium output at prices that make sense for indie creators.</p>
+            </div>
+          </div>
+          <div class="why-item reveal" style="--rd:0.2s">
+            <div class="wi-icon">◈</div>
+            <div class="wi-text">
+              <h4>Communication-first</h4>
+              <p>You always know where your project stands. Fast replies, clear timelines, and transparent revisions — no ghosting, no surprises.</p>
+            </div>
+          </div>
+          <div class="why-item reveal" style="--rd:0.3s">
+            <div class="wi-icon">◈</div>
+            <div class="wi-text">
+              <h4>Platform-native knowledge</h4>
+              <p>We understand what performs on Instagram, YouTube and LinkedIn — aspect ratios, safe zones, caption placement, optimal lengths and more.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════
+       CONTACT
+  ════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+
+        <!-- Left -->
+        <div class="contact-left reveal">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2 class="section-h2">Ready to make<br/><span class="gradient-text">something great?</span></h2>
+          <p class="contact-sub">Drop a message below or reach out directly. We respond within a few hours.</p>
+
+          <div class="contact-links">
+            <a href="tel:+916361915645" class="clink glass">
+              <span class="clink-icon">📞</span>
+              <div>
+                <span class="clink-label">Phone</span>
+                <span class="clink-val">+91 6361915645</span>
+              </div>
+            </a>
+            <a href="https://instagram.com/madival.edits" target="_blank" class="clink glass">
+              <span class="clink-icon">📸</span>
+              <div>
+                <span class="clink-label">Instagram</span>
+                <span class="clink-val">@madival.edits</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Decorative grid numbers -->
+          <div class="contact-deco" aria-hidden="true">
+            <span>100+</span><span>Projects</span>
+            <span>50+</span><span>Happy clients</span>
+            <span>4K</span><span>Max quality</span>
+            <span>24h</span><span>Turnaround</span>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="contact-right reveal" style="--rd:0.15s">
+          <form class="form glass-deep" id="contactForm" novalidate>
+            <h3 class="form-title">Send a Message</h3>
+
+            <div class="field">
+              <label for="fname">Your Name *</label>
+              <input type="text" id="fname" name="name" placeholder="e.g. Chethan A R" required/>
+            </div>
+            <div class="field">
+              <label for="femail">Email Address</label>
+              <input type="email" id="femail" name="email" placeholder="hello@example.com"/>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="fphone">Phone / WhatsApp</label>
+                <input type="tel" id="fphone" name="phone" placeholder="+91 XXXXX XXXXX"/>
+              </div>
+              <div class="field">
+                <label for="fservice">Service</label>
+                <select id="fservice" name="service">
+                  <option value="" disabled selected>Choose…</option>
+                  <option>Video Editing</option>
+                  <option>Photo Editing</option>
+                  <option>Cinematic Edit</option>
+                  <option>Rush Delivery</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="fmsg">Your Message *</label>
+              <textarea id="fmsg" name="message" rows="4" placeholder="Tell me about your project, deadline, platform..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit" id="submitBtn">
+              <span class="btn-label">Send Message</span>
+              <span class="btn-arrow">→</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════
+       FOOTER
+  ════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-bracket">[</span>ME<span class="brand-bracket">]</span>
+          <span class="footer-name">Madival Edits</span>
+        </div>
+        <p class="footer-tagline">Turning Clips into Cinematic Stories</p>
+        <nav class="footer-nav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#process">Process</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Madival Edits · Built with passion by Chethan A R</p>
+        <p class="footer-handle">@madival.edits</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="alert" aria-live="polite">
+    <span class="toast-check">✓</span>
+    <span class="toast-text">Message sent! We'll get back to you soon.</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
